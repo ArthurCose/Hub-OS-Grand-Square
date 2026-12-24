@@ -73,31 +73,31 @@ FishingShop.BAIT_ITEM_MAP = {
     description = "Lvl 2 Fish Bait\n\nAffects rank",
     consumable = true,
     price = 1,
-    -- unlocks after ~75 Piranha2s
-    upgrade_price = { 150, 50, 75, 100 }
+    -- unlocks after ~65 Piranha2s
+    upgrade_price = { 125, 50, 75, 100 }
   },
   ["bait:3"] = {
     name = "HoneyPot",
     description = "Lvl 3 Fish Bait\n\nAffects rank",
     consumable = true,
     price = 2,
-    -- unlocks after ~100 Piranha3s
-    upgrade_price = { 400, 100, 125, 150 }
+    -- unlocks after ~75 Piranha3s
+    upgrade_price = { 300, 100, 125, 150 }
   },
   ["bait:4"] = {
     name = "Cob",
     description = "Lvl 4 Fish Bait\n\nAffects rank",
     consumable = true,
     price = 3,
-    -- unlocks after ~125 PiranhaSPs
-    upgrade_price = { 1200, 200, 300, 400 }
+    -- unlocks after ~100 PiranhaSPs
+    upgrade_price = { 1000, 150, 200, 300 }
   },
   ["bait:5"] = {
     name = "BugCrumb",
     description = "Lvl 5 Fish Bait\n\nAffects rank",
     consumable = true,
     price = 5,
-    upgrade_price = { 3000, 1000, 2000, 3000 }
+    upgrade_price = { 2500, 1000, 2000, 3000 }
   }
 }
 
@@ -106,13 +106,13 @@ local MOD_ITEMS = {
   ["mod:fish_chip"] = {
     name = "Fish",
     description = "Toss a\nfish onto\nthe field",
-    price = 2000,
+    price = 1500,
     package_id = "GrandSquare.Cards.Fish"
   },
   ["mod:flock_chip"] = {
     name = "Flock",
     description = "Swarm with Beat",
-    price = 2500,
+    price = 1500,
     package_id = "GrandSquare.Cards.Flock"
   },
 }
